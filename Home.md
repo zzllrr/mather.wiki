@@ -6,4 +6,6 @@ for non-JavaScript libraries about Math, visit [project 2](https://github.com/zz
 
 中文资料放在
 https://my.oschina.net/zzllrr 
+以及
 https://www.cnblogs.com/zzllrr/
+
