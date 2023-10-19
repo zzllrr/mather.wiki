@@ -4385,6 +4385,8 @@ F	◌⃰
 
 参考资料：
 
+https://github.com/zzllrr/mather/wiki/Unicode-Math
+
 https://unicode.org/versions/Unicode15.1.0/
 
 https://www.unicode.org/charts/PDF/U2200.pdf
