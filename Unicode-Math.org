@@ -4398,3 +4398,5 @@ https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode
 https://en.wikipedia.org/wiki/Glossary_of_mathematical_symbols
 
 http://emt.bjtu.edu.cn/cn/mathematical-symbols/
+
+https://staff.washington.edu/jon/z/glossary.html
